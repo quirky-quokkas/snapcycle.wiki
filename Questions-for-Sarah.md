@@ -1,4 +1,4 @@
-- What do we do for graphics? Images from the web? Talk to a designer? Make our own?
+- Branching / GitHub organization
 - Setting up MongoDB - same as Instagram?
 - Creating a custom user class? 
-- Branching / GitHub organization
+- What do we do for graphics? Images from the web? Talk to a designer? Make our own?
