@@ -1,4 +1,5 @@
 - Branching / GitHub organization
+- What does "merge remote tracking branch" mean
 - Setting up MongoDB - same as Instagram?
 - Creating a custom user class? 
 - What do we do for graphics? Images from the web? Talk to a designer? Make our own?
