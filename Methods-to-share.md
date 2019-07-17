@@ -1,2 +1,3 @@
-RegisterViewController- getPFFileFromImage
+RegisterViewController- getPFFileFromImage 
+
 LoginViewController- showErrorAlertWithOKAndMessage
