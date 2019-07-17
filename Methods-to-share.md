@@ -1,1 +1,1 @@
-getPFImageFromFile
+getPFFileFromImage
