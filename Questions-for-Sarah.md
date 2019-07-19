@@ -3,4 +3,4 @@
 - Setting up MongoDB - same as Instagram?
 - Creating a custom user class? 
 - What do we do for graphics? Images from the web? Talk to a designer? Make our own?
-- Discard all changes?
+- Class methods: store in one file? get methods from multiple files?
