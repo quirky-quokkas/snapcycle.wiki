@@ -16,3 +16,5 @@
 - User’s apple watch can recognize gesture to throw away trash
 - User receives reminders to throw away trash
 - User can map to locations to recycle special items
+- App can determine user's location -> app updates trash laws for location
+- User can delete account
