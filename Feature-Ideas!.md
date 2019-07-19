@@ -17,4 +17,7 @@
 - User receives reminders to throw away trash
 - User can map to locations to recycle special items
 - App can determine user's location -> app updates trash laws for location
+
+**Ideas as we code**
 - User can delete account
+- Alert temporary VC when no wifi, camera doesn't work, etc.
