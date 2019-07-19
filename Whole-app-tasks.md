@@ -1,2 +1,5 @@
-- User testing -> add to running list of test cases
+- User testing
+  - add to running list of test cases
+  - make note of additional alerts
+  - think about design of the app, how to make it simpler/more intuitive/easier
 - App design
