@@ -22,3 +22,4 @@
 - User can delete account
 - Alert temporary VC when no wifi, camera doesn't work, etc.
 - Helped eliminate XX bottles from landfill -> like water bottle fill ups
+- User can make their own categories
