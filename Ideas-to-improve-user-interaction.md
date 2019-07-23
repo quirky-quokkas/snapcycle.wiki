@@ -6,7 +6,7 @@
 
 CAMERA:
 - slow zoom, also don't zoom in as much
-[X] apply tap to focus/exposure?
+- [X] apply tap to focus/exposure?
 - button
 - when new session opens, new camera screen opens
 - double tap to zoom
