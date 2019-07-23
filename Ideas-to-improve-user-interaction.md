@@ -6,9 +6,10 @@
 
 CAMERA:
 - slow zoom, also don't zoom in as much
-- apply tap to focus/exposure?
+[X] apply tap to focus/exposure?
 - button
 - when new session opens, new camera screen opens
+- double tap to zoom
 
 DETAILS:
 - make the photo view screen a bit bigger; user can tap image to view enlarged and maybe cropped around the item?
