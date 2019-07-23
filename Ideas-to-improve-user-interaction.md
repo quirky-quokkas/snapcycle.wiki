@@ -4,8 +4,14 @@
 - user can make their own categories
 - chunky buttons, bold text, concise text, animated text?, clear color scheme
 
+CAMERA:
+- slow zoom, also don't zoom in as much
+- apply tap to focus/exposure?
+- button
+- when new session opens, new camera screen opens
+
 DETAILS:
-- make the photo view screen a bit bigger, maybe cropped around the item?
+- make the photo view screen a bit bigger; user can tap image to view enlarged and maybe cropped around the item?
 
 PROFILE:
 - graph animations on profile screen only on viewDidLoad, not viewDidAppear
