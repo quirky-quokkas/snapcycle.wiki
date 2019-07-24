@@ -14,6 +14,7 @@ CAMERA:
 - button
 - when new session opens, new camera screen opens
 - double tap to zoom
+- cancels tap so if double tap on focus, only one frame at a time
 
 DETAILS:
 - [x] make the photo view screen a bit bigger; user can tap image to view enlarged
