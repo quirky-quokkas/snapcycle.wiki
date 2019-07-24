@@ -3,6 +3,7 @@
 - activity indicators
 - user can make their own categories
 - chunky buttons, bold text, concise text, animated text?, clear color scheme
+- lock in portrait view
 
 NAVIGATION BAR: 
 - [X] add snapcycle logo: https://helpx.adobe.com/creative-cloud/help/add-fonts.html
