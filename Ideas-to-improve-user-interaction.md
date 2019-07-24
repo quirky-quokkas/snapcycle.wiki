@@ -5,7 +5,7 @@
 - chunky buttons, bold text, concise text, animated text?, clear color scheme
 
 NAVIGATION BAR: 
-- add snapcycle logo: https://helpx.adobe.com/creative-cloud/help/add-fonts.html
+- [X] add snapcycle logo: https://helpx.adobe.com/creative-cloud/help/add-fonts.html
 
 CAMERA:
 - [X] slow zoom, also don't zoom in as much
