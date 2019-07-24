@@ -19,6 +19,7 @@ CAMERA:
 
 DETAILS:
 - [x] make the photo view screen a bit bigger; user can tap image to view enlarged
+- [x] update UI look
 - maybe cropped around the item in enlarged view?
 - remove status bar in enlarged view
 
