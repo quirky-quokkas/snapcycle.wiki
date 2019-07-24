@@ -12,7 +12,9 @@ CAMERA:
 - double tap to zoom
 
 DETAILS:
-- make the photo view screen a bit bigger; user can tap image to view enlarged and maybe cropped around the item?
+- [x] make the photo view screen a bit bigger; user can tap image to view enlarged
+- maybe cropped around the item in enlarged view?
+- remove status bar in enlarged view
 
 PROFILE:
 - graph animations on profile screen only on viewDidLoad, not viewDidAppear
