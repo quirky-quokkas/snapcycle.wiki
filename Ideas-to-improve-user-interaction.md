@@ -20,7 +20,7 @@ CAMERA:
 DETAILS:
 - [x] make the photo view screen a bit bigger; user can tap image to view enlarged
 - [x] update UI look
-- make image view aspect fit after all, center doesn't work as well with categories pic
+- [x] make image view aspect fit after all, center doesn't work as well with categories pic
 - maybe cropped around the item in enlarged view?
 - remove status bar in enlarged view
 
