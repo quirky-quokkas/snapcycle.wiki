@@ -31,9 +31,9 @@ PROFILE:
 
 NEW USER:
 - ProfileVC: "Zero stats - log your trash to track your progress!" placeholder text
-- 
 
 
+MELODY TIPS:
 - green for recycle, pick icons
 - winner gets notification that they won
 - different pop up for choosing the wrong bin -> try again or better next time
