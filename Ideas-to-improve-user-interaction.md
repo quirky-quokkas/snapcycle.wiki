@@ -32,3 +32,17 @@ PROFILE:
 NEW USER:
 - ProfileVC: "Zero stats - log your trash to track your progress!" placeholder text
 - 
+
+
+- green for recycle, pick icons
+- winner gets notification that they won
+- different pop up for choosing the wrong bin -> try again or better next time
+- break image up into different trash objects
+- user can add photo through categories page
+- blur background with Kyle's dialog box image
+- make everything center
+- filter box
+- tab on competition page for today/yesterday comps
+- facebook icon library
+- alert to welcome for new users
+- splash screen to introduce new users
