@@ -42,7 +42,7 @@ MELODY TIPS:
 - blur background with Kyle's dialog box image
 - make everything center
 - filter box
-- tab on competition page for today/yesterday comps -> UIPageViewController
+- tab on competition page for today/yesterday comps -> UIPageViewController, https://www.thorntech.com/2015/08/need-to-create-an-onboarding-flow-for-your-mobile-app-heres-how-to-do-it-using-uipageviewcontroller-in-swift/
 - facebook icon library
 - alert to welcome for new users
 - splash screen to introduce new users
