@@ -4,6 +4,7 @@
 - activity indicators
 - user can make their own categories
 - chunky buttons, bold text, concise text, animated text?, clear color scheme
+- move profile tab to far right
 - [x] lock in portrait view
 
 NAVIGATION BAR: 
@@ -29,6 +30,7 @@ PROFILE:
 - graph animations on profile screen only on viewDidLoad, not viewDidAppear
 - click "Become a better Snapcycler!" status and see which items were disposed incorrectly
 - tap profile image placeholder to change profile pic
+- is popup on trash details too big?
 
 NEW USER:
 - ProfileVC: "Zero stats - log your trash to track your progress!" placeholder text
