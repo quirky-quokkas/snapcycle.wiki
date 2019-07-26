@@ -13,7 +13,7 @@ CAMERA:
 - [X] slow zoom, also don't zoom in as much
 - [X] apply tap to focus/exposure?
 - [X] relax frame animation and update colors to match
-- button
+- [X] button
 - when new session opens, new camera screen opens
 - double tap to zoom
 - cancels tap so if double tap on focus, only one frame at a time
