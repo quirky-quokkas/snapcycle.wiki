@@ -1,3 +1,4 @@
+**QUESTION: Is it better to implement features really well or implement multiple features? breadth or depth?**
 - user can delete account
 - temporary alertVC when feature does not work
 - activity indicators
