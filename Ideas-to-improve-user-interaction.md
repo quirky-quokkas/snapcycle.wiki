@@ -59,3 +59,16 @@ https://stackoverflow.com/questions/18398796/uipageviewcontroller-and-storyboard
 - facebook icon library
 - alert to welcome for new users
 - splash screen to introduce new users
+
+SARAH TIPS
+- why is app slower on the first rundown? faster after you log the first piece of trash
+- dismiss keyboard from signup screen
+- updating the "Good work" alert -> option to redo? heads up on disposing incorrectly?
+- info on tapping trash from scroll view -> where should this data go? detailsVC?
+- wraparound text
+- add snapcycle logo to header on profile and competition
+- competition instructions
+- somehow track which items you throw away most
+- logout as a tab?
+- 7 day vs. 14 day results
+- onboarding splash screen
