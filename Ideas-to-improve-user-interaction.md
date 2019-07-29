@@ -29,7 +29,10 @@ DETAILS:
 PROFILE:
 - graph animations on profile screen only on viewDidLoad, not viewDidAppear
 - click "Become a better Snapcycler!" status and see which items were disposed incorrectly
-- tap profile image placeholder to change profile pic
+- [X] tap profile image placeholder to change profile pic
+  - make obvious that user taps photo to update profile pic
+  - add white circle around profile pic like FB's profile page
+  - when user taps profile pic, option to open camera or camera roll
 - is popup on trash details too big?
 
 NEW USER:
