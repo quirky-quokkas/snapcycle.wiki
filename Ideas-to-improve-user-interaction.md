@@ -6,6 +6,7 @@
 - chunky buttons, bold text, concise text, animated text?, clear color scheme
 - move profile tab to far right
 - [x] lock in portrait view
+- have navigation tab bar color match our app's colors
 
 NAVIGATION BAR: 
 - [X] add snapcycle logo: https://helpx.adobe.com/creative-cloud/help/add-fonts.html
