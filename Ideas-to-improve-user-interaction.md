@@ -73,3 +73,5 @@ SARAH TIPS
 - 7 day vs. 14 day results
 - onboarding splash screen
 - pop up when user next opens the app after they have won the competition
+
+new tab bar library: https://github.com/PageMenu/PageMenu
