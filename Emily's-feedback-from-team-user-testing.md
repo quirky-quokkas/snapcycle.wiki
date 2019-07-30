@@ -20,3 +20,21 @@ SHRUTI
 
 DAVID
 - error loading camera, when he was logged in to another phone
+
+CASSIDHE
+- font size on photo log details is very small; images are also stretched
+- snapcycle logo not on detailsVC
+- photo log: what about trash that can go in multiple bins
+- update alert to match what users should have done
+- tapped choose time, didn't select a time, and can scroll through profile with clear photo log background
+- update "choose time" to show what he has already chosen
+- what matters most is knowing correct disposal
+- see leaders' number of landfill items
+- comp: autoscroll to where user is in the rankings
+- comp: can't scroll to bottom
+- pull to refresh comp rankings -> show refresh icon
+- glyphs on navigation tab bar to show don't just need to tap text
+- edit profile pic - camera or cam roll
+- change location
+- histogram for accuracy to show how habits have improved
+- would randomly take pic to see what happens -> maybe tutorial for first pic?
