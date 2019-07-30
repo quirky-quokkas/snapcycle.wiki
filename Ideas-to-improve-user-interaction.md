@@ -72,3 +72,4 @@ SARAH TIPS
 - logout as a tab?
 - 7 day vs. 14 day results
 - onboarding splash screen
+- pop up when user next opens the app after they have won the competition
