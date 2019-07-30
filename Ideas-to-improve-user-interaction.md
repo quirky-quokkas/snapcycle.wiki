@@ -76,3 +76,4 @@ SARAH TIPS
 
 new tab bar library: https://github.com/PageMenu/PageMenu
 customize segmented control: https://www.codementor.io/kevinfarst/designing-a-button-bar-style-uisegmentedcontrol-in-swift-cg6cf0dok
+segmented control to switch between VC's: https://cocoacasts.com/managing-view-controllers-with-container-view-controllers/
