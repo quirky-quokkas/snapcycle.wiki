@@ -17,3 +17,6 @@ SHRUTI
 - be aware of the competition before she signs up with the app, incentive
 - ProfileVC: useful to know if she has trashed correctly (including over period of time), more valuable than pie chart. didn't think of initially scrolling. 
 - logout from more pages, at least consistency in the design for nav buttons
+
+DAVID
+- error loading camera, when he was logged in to another phone
