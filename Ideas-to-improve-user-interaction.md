@@ -75,3 +75,4 @@ SARAH TIPS
 - pop up when user next opens the app after they have won the competition
 
 new tab bar library: https://github.com/PageMenu/PageMenu
+customize segmented control: https://www.codementor.io/kevinfarst/designing-a-button-bar-style-uisegmentedcontrol-in-swift-cg6cf0dok
