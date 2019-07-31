@@ -1,6 +1,6 @@
 LAYOUT:
 - align stuff
-- remove bottom of VC label
+- [x] remove bottom of VC label
 - larger fonts; make fonts consistent
 - icons for nav tab
 
