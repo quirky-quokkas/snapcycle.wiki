@@ -37,7 +37,7 @@ PROFILE:
 - is popup on trash details too big?
 
 NEW USER:
-- ProfileVC: "Zero stats - log your trash to track your progress!" placeholder text
+- [x] ProfileVC: "Zero stats - log your trash to track your progress!" placeholder text
 
 
 MELODY TIPS:
@@ -63,11 +63,11 @@ https://stackoverflow.com/questions/18398796/uipageviewcontroller-and-storyboard
 
 SARAH TIPS
 - why is app slower on the first rundown? faster after you log the first piece of trash
-- dismiss keyboard from signup screen
+- [x]dismiss keyboard from signup screen
 - updating the "Good work" alert -> option to redo? heads up on disposing incorrectly?
 - info on tapping trash from scroll view -> where should this data go? detailsVC?
 - wraparound text
-- add snapcycle logo to header on profile and competition
+- [x] add snapcycle logo to header on profile and competition
 - competition instructions
 - somehow track which items you throw away most
 - logout as a tab?
