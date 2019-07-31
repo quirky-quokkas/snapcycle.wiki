@@ -40,7 +40,7 @@ COLLECTION:
 
 PROFILE SCREEN:
 - update text for choose time
-- aspect ratio for images in photo log
+- [x] aspect ratio for images in photo log
 - [x] edit profile indicator
 - user can edit profile pic from camera or camera roll
 - photo log details has extra space on the bottom
