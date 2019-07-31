@@ -23,7 +23,7 @@ REGISTER:
 - forgot password button
 
 CAMERA:
-- 
+- [X] "Do not allow" is not accounted for
 
 DETAILS:
 - alerts match what user should have done
