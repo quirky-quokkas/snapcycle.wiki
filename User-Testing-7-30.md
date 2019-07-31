@@ -30,7 +30,7 @@ DETAILS:
 - text overflow for additional details
 - feels like a table view, wants to scroll - remove spaces between each section
 - update garbage/landfill so we just use one word, not both
-- add snapcycle logo
+- [X] add snapcycle logo -> played with, and it looks better without since this is just a pop up
 
 COLLECTION:
 - search for item DNE -> other pops up
