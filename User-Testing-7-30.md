@@ -21,6 +21,7 @@ REGISTER:
 - return button auto-submits
 - sign up keyboard? so don't need to navigate to @ and .com?
 - forgot password button
+- username button first, then email, then password, then confirm password
 
 CAMERA:
 - [X] "Do not allow" is not accounted for
