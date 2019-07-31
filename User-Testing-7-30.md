@@ -42,7 +42,7 @@ PROFILE SCREEN:
 - update text for choose time
 - [x] aspect ratio for images in photo log
 - [x] edit profile indicator
-- user can edit profile pic from camera or camera roll
+- [x] user can edit profile pic from camera or camera roll
 - photo log details has extra space on the bottom
 - match default profile pic size
 - clarify what check and X marks mean, also clarify C,R,LF
