@@ -17,7 +17,7 @@ SPLASHSCREEN:
 
 REGISTER:
 - force only email format
-- make sure keyboard doesn't cover stuff up
+- [x] make sure keyboard doesn't cover stuff up
 - return button auto-submits
 - sign up keyboard? so don't need to navigate to @ and .com?
 - forgot password button
@@ -41,7 +41,7 @@ COLLECTION:
 PROFILE SCREEN:
 - update text for choose time
 - aspect ratio for images in photo log
-- edit profile indicator
+- [x] edit profile indicator
 - user can edit profile pic from camera or camera roll
 - photo log details has extra space on the bottom
 - match default profile pic size
