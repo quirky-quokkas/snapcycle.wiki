@@ -8,6 +8,7 @@ GENERAL:
 - swipe between tabs
 - logout button on every screen
 - sound
+- update image links
 
 SPLASHSCREEN:
 - explain buttons on detailsVC
