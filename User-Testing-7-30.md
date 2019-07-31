@@ -11,17 +11,26 @@ GENERAL:
 
 SPLASHSCREEN:
 - explain buttons on detailsVC
+- explain why user should allow camera
+- notify about the competition -> incentive to join
+- walk user through how to log trash -> maybe also include a tutorial for their first pic? or for new user?
 
 REGISTER:
 - force only email format
 - make sure keyboard doesn't cover stuff up
 - return button auto-submits
 - sign up keyboard? so don't need to navigate to @ and .com?
+- forgot password button
+
+CAMERA:
+- 
 
 DETAILS:
 - alerts match what user should have done
 - text overflow for additional details
 - feels like a table view, wants to scroll - remove spaces between each section
+- update garbage/landfill so we just use one word, not both
+- add snapcycle logo
 
 COLLECTION:
 - search for item DNE -> other pops up
@@ -33,19 +42,22 @@ PROFILE SCREEN:
 - update text for choose time
 - aspect ratio for images in photo log
 - edit profile indicator
+- user can edit profile pic from camera or camera roll
 - photo log details has extra space on the bottom
 - match default profile pic size
-- clarify what check and X marks mean, also C,R,LF
+- clarify what check and X marks mean, also clarify C,R,LF
 - delete/edit trash history
 - don't reload graph animation every time
 - photo log: white background
 - tap to change location
+- make it obvious that user can scroll?
+- histogram for accuracy to show how habits have improved
 
 COMPETITION:
 - swipe between today/yesterday
 - tap on leaderboard users should do something?
 - clarify how score is calculated
-- pull to refresh, when to update competition?
-- table view doesn't scroll all the way
-- changed profile pic isn't updated on competitionVC
+- [X] pull to refresh, when to update competition?
+- [X] table view doesn't scroll all the way
+- [X] changed profile pic isn't updated on competitionVC
 - lines to separate Today/Yesterday tabs
