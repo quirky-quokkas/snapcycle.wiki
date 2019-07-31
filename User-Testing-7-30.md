@@ -16,6 +16,7 @@ REGISTER:
 - force only email format
 - make sure keyboard doesn't cover stuff up
 - return button auto-submits
+- sign up keyboard? so don't need to navigate to @ and .com?
 
 DETAILS:
 - alerts match what user should have done
