@@ -2,11 +2,11 @@ LAYOUT:
 - align stuff
 - [x] remove bottom of VC label
 - larger fonts; make fonts consistent
-- icons for nav tab
+- [x] icons for nav tab
 
 GENERAL:
 - swipe between tabs
-- logout button on every screen
+- [x] logout button on every screen
 - sound
 - update image links
 
@@ -51,14 +51,14 @@ PROFILE SCREEN:
 - delete/edit trash history
 - don't reload graph animation every time
 - photo log: white background
-- tap to change location
+- [x] tap to change location
 - make it obvious that user can scroll?
 - histogram for accuracy to show how habits have improved
 
 COMPETITION:
 - swipe between today/yesterday
 - tap on leaderboard users should do something?
-- clarify how score is calculated
+- [x] clarify how score is calculated
 - [X] pull to refresh, when to update competition?
 - [X] table view doesn't scroll all the way
 - [X] changed profile pic isn't updated on competitionVC
