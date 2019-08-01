@@ -18,7 +18,7 @@ SPLASHSCREEN:
 
 REGISTER:
 - force only email format
-- [x] make sure keyboard doesn't cover stuff up
+- [x] make sure keyboard doesn't cover stuff up -> NOTE: could also put text fields inside a scroll view
 - return button auto-submits
 - sign up keyboard? so don't need to navigate to @ and .com?
 - forgot password button
