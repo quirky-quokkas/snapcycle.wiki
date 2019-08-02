@@ -13,7 +13,7 @@ GENERAL:
 SPLASHSCREEN:
 - [X] working!
 - explain buttons on detailsVC
-- explain why user should allow camera
+- [x] explain why user should allow camera
 - notify about the competition -> incentive to join
 - walk user through how to log trash -> maybe also include a tutorial for their first pic? or for new user?
 
@@ -55,7 +55,7 @@ PROFILE SCREEN:
 - photo log: white background
 - [x] tap to change location
 - make it obvious that user can scroll?
-- histogram for accuracy to show how habits have improved
+- [x] histogram for accuracy to show how habits have improved
 
 COMPETITION:
 - swipe between today/yesterday
