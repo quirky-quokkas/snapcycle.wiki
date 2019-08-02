@@ -38,7 +38,7 @@ DETAILS:
 
 COLLECTION:
 - search for item DNE -> other pops up
-- even number of categories
+- [x] even number of categories
 - newer iOS search bar
 - search should ignore case
 
