@@ -33,7 +33,7 @@ DETAILS:
 - [X] alerts match what user should have done
 - [X] text overflow for additional details
 - feels like a table view, wants to scroll - remove spaces between each section, bounce
-- update garbage/landfill so we just use one word, not both
+- [X] update garbage/landfill so we just use one word, not both
 - [X] add snapcycle logo -> played with, and it looks better without since this is just a pop up
 
 COLLECTION:
