@@ -11,6 +11,7 @@ GENERAL:
 - update image links
 
 SPLASHSCREEN:
+- [X] working!
 - explain buttons on detailsVC
 - explain why user should allow camera
 - notify about the competition -> incentive to join
@@ -28,9 +29,9 @@ CAMERA:
 - [X] "Do not allow" is not accounted for
 
 DETAILS:
-- alerts match what user should have done
-- text overflow for additional details
-- feels like a table view, wants to scroll - remove spaces between each section
+- [X] alerts match what user should have done
+- [X] text overflow for additional details
+- feels like a table view, wants to scroll - remove spaces between each section, bounce
 - update garbage/landfill so we just use one word, not both
 - [X] add snapcycle logo -> played with, and it looks better without since this is just a pop up
 
