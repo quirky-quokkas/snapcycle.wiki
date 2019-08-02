@@ -21,9 +21,10 @@ REGISTER:
 - force only email format
 - [x] make sure keyboard doesn't cover stuff up -> NOTE: could also put text fields inside a scroll view
 - return button auto-submits
-- sign up keyboard? so don't need to navigate to @ and .com?
-- forgot password button
-- username button first, then email, then password, then confirm password
+- [x] sign up keyboard? so don't need to navigate to @ and .com?
+- [x] forgot password button
+- [x] username button first, then email, then password, then confirm password
+- NOTE: app crashes when text is selected...
 
 CAMERA:
 - [X] "Do not allow" is not accounted for
