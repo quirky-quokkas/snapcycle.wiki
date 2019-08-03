@@ -18,13 +18,13 @@ SPLASHSCREEN:
 - walk user through how to log trash -> maybe also include a tutorial for their first pic? or for new user?
 
 REGISTER:
-- force only email format
+- [x] force only email format
 - [x] make sure keyboard doesn't cover stuff up -> NOTE: could also put text fields inside a scroll view
 - [x] return button auto-submits
 - [x] sign up keyboard? so don't need to navigate to @ and .com?
 - [x] forgot password button
 - [x] username button first, then email, then password, then confirm password
-- NOTE: app crashes when text is selected...
+- [x] NOTE: app crashes when text is selected...
 
 CAMERA:
 - [X] "Do not allow" is not accounted for
