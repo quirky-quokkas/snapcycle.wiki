@@ -65,3 +65,7 @@ COMPETITION:
 - [X] table view doesn't scroll all the way
 - [X] changed profile pic isn't updated on competitionVC
 - lines to separate Today/Yesterday tabs
+
+
+
+https://giphy.com/gifs/world-earth-l1KVcrdl7rJpFnY2s
