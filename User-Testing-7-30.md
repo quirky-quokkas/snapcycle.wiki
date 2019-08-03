@@ -8,7 +8,7 @@ GENERAL:
 - swipe between tabs
 - [x] logout button on every screen
 - sound
-- update image links
+- [X] update image links
 
 SPLASHSCREEN:
 - [X] working!
