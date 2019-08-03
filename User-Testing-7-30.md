@@ -40,7 +40,7 @@ COLLECTION:
 - search for item DNE -> other pops up
 - [x] even number of categories
 - newer iOS search bar
-- search should ignore case
+- [X] search should ignore case
 
 PROFILE SCREEN:
 - update text for choose time
