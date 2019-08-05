@@ -38,3 +38,11 @@ CASSIDHE
 - change location
 - histogram for accuracy to show how habits have improved
 - would randomly take pic to see what happens -> maybe tutorial for first pic?
+
+RAKESH
+- validate email -> check for more than just "@"
+- scroll on DetailsVC
+- continue scroll on splash screen to exit
+- exit on every screen from splash screen into button on profile
+- compare his progress to other people -> average comparison, average of all other people in area
+- 
