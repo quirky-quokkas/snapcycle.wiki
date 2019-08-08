@@ -29,7 +29,7 @@ ACTOR
 
 NARRATOR
 - Here's Emily's accuracy graph for the week, where she can see if she's throwing her trash in the right bins.
-- "Under Emily's trash history, you can see her logged photos and learn more about each item. Snapcycle helps you visualize your impact on the environment. [DEMONSTRATOR scroll to pie chart]
+- "Under Emily's trash history, you can see her logged photos and learn more about each item. Snapcycle helps you visualize your impact on the environment and identify ways you can improve. [DEMONSTRATOR scroll to pie chart]
 
 DEMONSTRATOR
 - "You can also track which bins you use most. Let's try to get that brown segment as small as possible." [DEMONSTRATOR profile to search]
