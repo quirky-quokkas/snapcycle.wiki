@@ -6,9 +6,9 @@ The US produces 230 million tons of trash each year. 75% of trash produced in Am
 It's important to throw away your trash correctly and according to your local rules. Snapcylce puts up-to-date info depending on your location right at your fingertips.
 
 *** pronouns: you? we? ACTOR? ****
-NARRATOR: holds mic
-ACTOR: displays/actions
-DEMONSTRATOR: holds phone
+NARRATOR: holds mic -- Taylor!
+ACTOR: displays/actions -- Emily!
+DEMONSTRATOR: holds phone -- Kyle!
 
 NARRATOR
 - "Let's say you have a piece of trash and you're not sure where it goes." [ACTOR hold up battery]
