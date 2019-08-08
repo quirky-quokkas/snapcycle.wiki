@@ -5,7 +5,7 @@ DEMONSTRATOR: holds phone -- Kyle!
 
 NARRATOR
 - Snapcycle motivates you to develop more sustainable trash disposal habits. 
-- "Let's say you have a piece of trash and you're not sure where it goes." [ACTOR hold up battery]
+- "Let's say you have a piece of trash and you're not sure where it goes." [ACTOR hold up yogurt container]
 - "snapcycle helps you quickly identify that item and know how to dispose of it" [DEMONSTRATOR camera to details]
 
 ACTOR
