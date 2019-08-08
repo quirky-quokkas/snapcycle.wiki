@@ -1,9 +1,12 @@
 - one liner + intro
-Snapcycle motivates you to develop more sustainable trash disposal habits. 
+NARRATOR
+- Snapcycle motivates you to develop more sustainable trash disposal habits. 
 
-The US produces 230 million tons of trash each year. 75% of trash produced in America is recyclable, but only 30% is actually recycled. Furthermore, recycling landfill items contaminates entire batches of usable recycled materials.
+DEMONSTRATOR
+- The US produces 230 million tons of trash each year. 75% of trash produced in America is recyclable, but only 30% is actually recycled. Furthermore, recycling landfill items contaminates entire batches of usable recycled materials.
 
-It's important to throw away your trash correctly and according to your local rules. Snapcylce puts up-to-date info depending on your location right at your fingertips.
+ACTOR
+- It's important to throw away your trash correctly and according to your local rules. Snapcycle puts up-to-date info depending on your location right at your fingertips.
 
 *** pronouns: you? we? ACTOR? ****
 NARRATOR: holds mic -- Taylor!
