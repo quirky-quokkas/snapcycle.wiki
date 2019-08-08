@@ -12,7 +12,7 @@ ACTOR
 - It's important to throw away your trash correctly and according to your local rules. Snapcycle uses your location to put current recycling info at your fingertips. [throw foil in bin]
 
 DEMONSTRATOR
-- Emily recycled it! [click button] 
+- Emily recycled it! Good job remembering to log your trash. [click button] 
 - "If you forget to take a picture but still want to record your trash, you can also search for items in our database." [DEMONSTRATOR types in a search and clicks]
 
 ACTOR
