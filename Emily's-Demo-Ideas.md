@@ -1,4 +1,4 @@
-- one liner
+- one liner + intro
 Snapcycle motivates you to develop more sustainable trash disposal habits. 
 
 The US produces 230 million tons of trash each year. 75% of trash produced in America is recyclable, but only 30% is actually recycled. Furthermore, recycling landfill items contaminates entire batches of usable recycled materials.
