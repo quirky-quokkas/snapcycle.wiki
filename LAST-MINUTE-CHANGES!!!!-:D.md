@@ -1,0 +1,37 @@
+- [x] update other to gray pic
+- [x] Check and X are what we did?
+- [x] DOUBLE CHECK CURRENT DATE!!!
+- News:
+    - tap to dismiss keyboard/cancel button
+    - only need to see "Daily News" once -> scroll?
+    - English only articles?
+    - "pollution" first
+- Splash Screen 
+    - design
+    - gifs
+- Profile:
+    - photo log
+    - long username ends in ... on profile
+        - spacing between start/end date on photo log
+        - flicker on scroll
+    - add decomposition info on details
+    - update section names
+- Competition:
+    - tap on competitors to see their stats and how long they have been a member
+    - different daily comps: best daily accuracy
+    - line under today/yesterday tabs
+- General:
+    - swipe to switch tabs
+    - make tab icons' blue scblue
+    - no internet alert error
+- detailsVC
+    - make detailsVC look less scrollable
+    - increase button height
+- server
+    - update details for demo objects and details info
+
+- practice 2min demo
+- ask people to play with our app
+- image recognition
+    - add more categories
+    - include other?
