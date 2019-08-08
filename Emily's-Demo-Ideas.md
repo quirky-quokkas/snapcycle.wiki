@@ -25,7 +25,7 @@ NARRATOR
 
 ACTOR
 - "Uhh the recycling is all the way over there, I'm in a rush and I'll just throw it in the landfill." [DEMONSTRATOR camera to profile]
-- Let's face it, we don't throw away things correctly every time, but Snapcycle shows you how much trash you're generating and helps you improve. Let's check out my profile...
+- Let's face it, we don't throw away things correctly every time, but Snapcycle shows you how much trash you generate and helps you improve. Let's check out my profile...
 
 NARRATOR
 - Here's Emily's accuracy graph for the week, where she can see if she's throwing her trash in the right bins.
