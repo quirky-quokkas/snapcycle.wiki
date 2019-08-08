@@ -31,11 +31,10 @@ NARRATOR
 DEMONSTRATOR
 - "You can also track which bins you use most. Let's try to get that brown segment as small as possible." [DEMONSTRATOR profile to search]
 
+- "To help motivate you, Snapcycle runs a daily competition that any user can join." [DEMONSTRATOR join ACTOR into competition]
+
 ACTOR
 - "If I forget to take a picture of a trash item but still want to record it, or if image recognition is having a rough day, I can search for an item and add it to my history." [DEMONSTRATOR to competition]
-
-DEMONSTRATOR
-- "Snapcycle runs a daily competition that any user can join." [DEMONSTRATOR join ACTOR into competition]
 
 ACTOR
 - Still behind Taylor :(( I want to win a badge!
