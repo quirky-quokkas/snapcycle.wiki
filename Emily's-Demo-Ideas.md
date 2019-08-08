@@ -1,4 +1,3 @@
-- one liner + intro
 NARRATOR
 - Snapcycle motivates you to develop more sustainable trash disposal habits. 
 
