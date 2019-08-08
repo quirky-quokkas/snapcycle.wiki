@@ -2,10 +2,10 @@
 - [x] Check and X are what we did?
 - [x] DOUBLE CHECK CURRENT DATE!!!
 - News:
-    - tap to dismiss keyboard/cancel button
+    - [x] tap to dismiss keyboard/cancel button
     - only need to see "Daily News" once -> scroll?
     - English only articles?
-    - "pollution" first
+    - [x] "pollution" first
 - Splash Screen 
     - design
     - gifs
