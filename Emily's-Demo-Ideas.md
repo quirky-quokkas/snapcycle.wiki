@@ -22,15 +22,14 @@ NARRATOR
 
 ACTOR
 - "Uhh the recycling is all the way over there, I'm in a rush and I'll just throw it in the landfill." [DEMONSTRATOR camera to profile]
+- Let's face it, we don't throw away things correctly every time, but Snapcycle helps you track your progress and improve. Let's check out my profile...
 
 NARRATOR
-- Let's face it, we don't throw away things correctly every time, but Snapcycle helps you track your progress and improve. Let's check out Emily's profile...
 - "On Emily's accuracy graph, you can see she is at 50% - 50% of her trash items today were disposed correctly." [DEMONSTRATOR scroll to photo log]
 - "Under Emily's trash history, you can see details of their disposal and learn how to improve." [DEMONSTRATOR scroll to pie chart]
 
 DEMONSTRATOR
 - "You can also track which bins you use most. Let's try to get that brown segment as small as possible." [DEMONSTRATOR profile to search]
-
 - "To help motivate you, Snapcycle runs a daily competition that any user can join. You can win badges and connect with your community." [DEMONSTRATOR join ACTOR into competition]
 
 ACTOR
