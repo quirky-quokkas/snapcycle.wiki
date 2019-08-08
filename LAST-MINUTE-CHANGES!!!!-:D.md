@@ -11,9 +11,9 @@
     - gifs
 - Profile:
     - photo log
-    - long username ends in ... on profile
         - spacing between start/end date on photo log
         - flicker on scroll
+    - long username ends in ... on profile
     - add decomposition info on details
     - update section names
 - Competition:
