@@ -19,11 +19,13 @@ ACTOR
 - "Let's try something else" [ACTOR hold up water bottle] [DEMONSTRATOR incorrectly disposes, details to camera]
 
 NARRATOR
-- The US produces 230 million tons of trash each year. 75% of trash produced in America is recyclable, but only 30% is actually recycled.
+- Raise your hand if you think that plastic waterbottles should be recycled
+- You're right!
+- But 90% of plastic bottles end up in the landfill anyway.
 
 ACTOR
 - "Uhh the recycling is all the way over there, I'm in a rush and I'll just throw it in the landfill." [DEMONSTRATOR camera to profile]
-- Let's face it, we don't throw away things correctly every time, but Snapcycle helps you track your progress and improve. Let's check out my profile...
+- Let's face it, we don't throw away things correctly every time, but Snapcycle shows you how much trash you're generating and helps you improve. Let's check out my profile...
 
 NARRATOR
 - Here's Emily's accuracy graph for the week, where she can see if she's throwing her trash in the right bins.
