@@ -9,9 +9,10 @@ NARRATOR
 - "snapcycle helps you quickly identify that item and know how to dispose of it" [DEMONSTRATOR camera to details]
 
 ACTOR
-- It's important to throw away your trash correctly and according to your local rules. Snapcycle puts up-to-date recycling info depending on your location right at your fingertips.
+- It's important to throw away your trash correctly and according to your local rules. Snapcycle uses your location to put current recycling info at your fingertips. [throw foil in bin]
 
 DEMONSTRATOR
+- Emily recycled it! [click button] 
 - "If you forget to take a picture but still want to record your trash, you can also search for items in our database." [DEMONSTRATOR types in a search and clicks]
 
 ACTOR
@@ -25,8 +26,8 @@ ACTOR
 - Let's face it, we don't throw away things correctly every time, but Snapcycle helps you track your progress and improve. Let's check out my profile...
 
 NARRATOR
-- "On Emily's accuracy graph, you can see she is at 50% - 50% of her trash items today were disposed correctly." [DEMONSTRATOR scroll to photo log]
-- "Under Emily's trash history, you can see details of their disposal and learn how to improve." [DEMONSTRATOR scroll to pie chart]
+- Here's Emily's accuracy graph for the week, where she can see if she's throwing her trash in the right bins.
+- "Under Emily's trash history, you can see her logged photos and learn more about each item." [DEMONSTRATOR scroll to pie chart]
 
 DEMONSTRATOR
 - "You can also track which bins you use most. Let's try to get that brown segment as small as possible." [DEMONSTRATOR profile to search]
