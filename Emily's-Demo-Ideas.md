@@ -12,7 +12,7 @@ ACTOR
 - It's important to throw away your trash correctly and according to your local rules. Snapcycle puts up-to-date recycling info depending on your location right at your fingertips.
 
 DEMONSTRATOR
-- "Record your disposal to track your trash habits" [DEMONSTRATOR correctly disposes, details to camera]
+- "If you forget to take a picture but still want to record your trash, you can also search for items in our database." [DEMONSTRATOR types in a search and clicks]
 
 ACTOR
 - "Let's try something else" [ACTOR hold up water bottle] [DEMONSTRATOR incorrectly disposes, details to camera]
@@ -31,10 +31,7 @@ NARRATOR
 DEMONSTRATOR
 - "You can also track which bins you use most. Let's try to get that brown segment as small as possible." [DEMONSTRATOR profile to search]
 
-- "To help motivate you, Snapcycle runs a daily competition that any user can join." [DEMONSTRATOR join ACTOR into competition]
-
-ACTOR
-- "If I forget to take a picture of a trash item but still want to record it, or if image recognition is having a rough day, I can search for an item and add it to my history." [DEMONSTRATOR to competition]
+- "To help motivate you, Snapcycle runs a daily competition that any user can join. You can win badges and connect with your community." [DEMONSTRATOR join ACTOR into competition]
 
 ACTOR
 - Still behind Taylor :(( I want to win a badge!
