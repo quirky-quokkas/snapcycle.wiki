@@ -1,4 +1,6 @@
 - one liner
+Snapcycle motivates you to develop more sustainable trash disposal habits. 
+
 *** pronouns: you? we? ACTOR? ****
 NARRATOR: holds mic
 ACTOR: displays/actions
