@@ -2,7 +2,8 @@
 - [x] Check and X are what we did?
 - [x] DOUBLE CHECK CURRENT DATE!!!
 - News:
-    - [x] tap to dismiss keyboard/cancel button
+    - [x] keyboard cancel button
+    - tap to dismiss keyboard
     - only need to see "Daily News" once -> scroll?
     - English only articles?
     - [x] "pollution" first
