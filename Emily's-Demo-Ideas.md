@@ -35,18 +35,12 @@ ACTOR
 - "If I forget to take a picture of a trash item but still want to record it, or if image recognition is having a rough day, I can search for an item and add it to my history." [DEMONSTRATOR to competition]
 
 DEMONSTRATOR
-- "Snapcycle runs a daily competition that any user can join. Participants compete to see who can add the fewest items to the landfill each day." [DEMONSTRATOR join ACTOR into competition]
+- "Snapcycle runs a daily competition that any user can join." [DEMONSTRATOR join ACTOR into competition]
 
 ACTOR
-- "Wait! I have another trash item!" [ACTOR hold up box] [DEMONSTRATOR competition to camera, snap pic of ACTOR with box, record as compost]
-- "Let's see the rankings." [DEMONSTRATOR camera to competition]
-- "Still in first. Phew!"
+- Still behind Taylor :(( I want to win a badge!
 
 NARRATOR
-- "Want to keep that lead? Checkout the News tab for recycling tips and tricks." [DEMONSTRATOR competition to news, tap on article]
+- "Checkout the News tab for recycling tips and tricks." [DEMONSTRATOR competition to news, tap on article]
 
-ACTOR
-- "Cool!"
-
-NARRATOR
-- 
+Snap a photo of your trash, track your progress over time, and become more environmentally conscious. Together we can make the world a greener place!
