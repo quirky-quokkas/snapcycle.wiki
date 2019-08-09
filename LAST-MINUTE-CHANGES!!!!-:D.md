@@ -30,6 +30,8 @@
     - increase button height
 - server
     - update details for demo objects and details info
+- Search
+    - update category order
 
 - practice 2min demo
 - ask people to play with our app
