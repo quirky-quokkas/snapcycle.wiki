@@ -24,7 +24,7 @@
 - General:
     - swipe to switch tabs
     - [x] make tab icons' blue scblue
-    - no internet alert error
+    - [x] no internet alert error
 - detailsVC
     - make detailsVC look less scrollable
     - increase button height -> make login and register match
