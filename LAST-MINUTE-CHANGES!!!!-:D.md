@@ -27,7 +27,7 @@
     - no internet alert error
 - detailsVC
     - make detailsVC look less scrollable
-    - increase button height
+    - increase button height -> make login and register match
 - server
     - update details for demo objects and details info
 - Search
