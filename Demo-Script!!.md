@@ -21,11 +21,11 @@ ACTOR
 NARRATOR
 - Raise your hand if you think that plastic waterbottles should be recycled
 - You're right!
-- But 90% of plastic bottles end up in the landfill anyway.
+- But 90% of plastic bottles end up in the landfill anyway. (We use 1 million disposable bottles across the globe-- per minute! Each person contributes to our huge collective impact on the environment)
 
 ACTOR
 - "Uhh the recycling is all the way over there, I'm in a rush and I'll just throw it in the landfill." [DEMONSTRATOR camera to profile]
-- Let's face it, we don't throw away things correctly every time, but Snapcycle shows you how much trash you generate and helps you improve. Let's check out my profile...
+- Let's face it, we don't throw away things correctly every time, but Snapcycle helps you acknowledge how much trash you generate and gives you ways to improve. Let's check out my profile...
 
 NARRATOR
 - Here's Emily's accuracy graph for the week, where she can see if she's throwing her trash in the right bins.
