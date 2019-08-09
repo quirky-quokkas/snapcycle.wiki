@@ -4,7 +4,7 @@
 - News:
     - [x] keyboard cancel button
     - [x] tap to dismiss keyboard
-    - only need to see "Daily News" once -> scroll?
+    - [x] only need to see "Daily News" once -> scroll?
     - English only articles?
     - [x] "pollution" first
 - Splash Screen 
