@@ -23,7 +23,7 @@
     - line under today/yesterday tabs
 - General:
     - swipe to switch tabs
-    - make tab icons' blue scblue
+    - [x] make tab icons' blue scblue
     - no internet alert error
 - detailsVC
     - make detailsVC look less scrollable
