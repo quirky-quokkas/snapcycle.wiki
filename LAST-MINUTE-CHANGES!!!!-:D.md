@@ -38,3 +38,8 @@
 - image recognition
     - add more categories
     - include other?
+
+- Stretch ideas
+    - different kinds of competitions
+    - autolayout
+    - pull data from an actual website
