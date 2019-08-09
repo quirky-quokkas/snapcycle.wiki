@@ -39,4 +39,5 @@ ACTOR
 - Still behind Taylor :(( I want to win a badge!
 - "Checkout the News tab for recycling tips and tricks." [DEMONSTRATOR competition to news, tap on article]
 
+[ACTOR scroll through splash screens]
 Snapcycle - Snap a photo of your trash, track your progress over time, and become more environmentally conscious. Together we can make the world a greener place!
