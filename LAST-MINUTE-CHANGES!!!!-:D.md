@@ -27,11 +27,11 @@
     - [x] no internet alert error
 - detailsVC
     - make detailsVC look less scrollable
-    - increase button height -> make login and register match
+    - [x] increase button height -> make login and register match
 - server
-    - update details for demo objects and details info
+    - [x] update details for demo objects and details info
 - Search
-    - update category order
+    - [x] update category order
 
 - practice 2min demo
 - ask people to play with our app
