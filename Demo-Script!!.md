@@ -28,11 +28,11 @@ ACTOR
 - Let's face it, we don't throw away things correctly every time, but Snapcycle helps you acknowledge how much trash you generate and gives you ways to improve. Let's check out my profile...
 
 NARRATOR
-- Here's Emily's accuracy graph for the week, where she can see if she's throwing her trash in the right bins.
-- "Under Emily's trash history, you can see her logged photos and learn more about each item. Snapcycle helps you visualize your impact on the environment and identify ways you can improve. [DEMONSTRATOR scroll to pie chart]
+- Here's Emily's accuracy graph for the week. She can see if she's throwing her trash in the right bins and track her progress over time.
+- "Under Emily's trash log, you can see her logged photos and learn more about each item. Snapcycle helps you visualize your impact on the environment and identify ways you can improve. [DEMONSTRATOR scroll to pie chart]
 
 DEMONSTRATOR
-- "You can also track which bins you use most. Let's try to get that brown segment as small as possible." [DEMONSTRATOR profile to search]
+- "You can also track which bins you use most. Let's try to get that landfill segment as small as possible." [DEMONSTRATOR profile to search]
 - "To help motivate you, Snapcycle runs a daily competition that any user can join. You can win badges and connect with your community." [DEMONSTRATOR join ACTOR into competition]
 
 ACTOR
