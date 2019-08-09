@@ -11,12 +11,12 @@
     - design
     - gifs
 - Profile:
-    - photo log
-        - spacing between start/end date on photo log
-        - flicker on scroll
+    - [x] photo log
+        - [x] spacing between start/end date on photo log
+        - [x] flicker on scroll
     - long username ends in ... on profile
     - add decomposition info on details
-    - update section names
+    - [x] update section names
 - Competition:
     - tap on competitors to see their stats and how long they have been a member
     - different daily comps: best daily accuracy
