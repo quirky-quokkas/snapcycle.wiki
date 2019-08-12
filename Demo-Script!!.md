@@ -9,10 +9,10 @@ NARRATOR
 - "snapcycle helps you quickly identify that item and know how to dispose of it" [DEMONSTRATOR camera to details]
 
 ACTOR
-- It's important to throw away your trash correctly and according to your local rules. Snapcycle uses your location to put current recycling info at your fingertips. [throw foil in bin]
+- It's important to throw away your trash correctly and according to your local rules. Snapcycle uses your location to tell you where each item goes. [throw foil in bin]
 
 DEMONSTRATOR
-- Log your trash, three buttons...
+- Log your trash using any of the three buttons depending on how you disposed of it. 
 - "If you forget to take a picture but still want to record your trash, you can also search for items in our database." [DEMONSTRATOR types in a search and clicks]
 
 ACTOR
