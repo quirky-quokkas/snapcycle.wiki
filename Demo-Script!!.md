@@ -19,17 +19,21 @@ ACTOR
 - "Let's try something else" [ACTOR hold up water bottle] [DEMONSTRATOR incorrectly disposes, details to camera]
 
 NARRATOR
+- Need audience participation here
 - Raise your hand if you think that plastic waterbottles should be recycled
-- You're right!
-- But 90% of plastic bottles end up in the landfill anyway. (We use 1 million disposable bottles across the globe-- per minute! Each person contributes to our huge collective impact on the environment)
+- You're right! But sometimes it's not enough to know where things go- 90% of plastic bottles end up in the landfill anyway.
+- That's why Snapcycle is here to help.
 
 ACTOR
 - "Uhh the recycling is all the way over there, I'm in a rush and I'll just throw it in the landfill." [DEMONSTRATOR camera to profile]
 - Let's face it, we don't throw away things correctly every time, but Snapcycle helps you acknowledge how much trash you generate and gives you ways to improve. Let's check out my profile...
 
 NARRATOR
-- Here's Emily's accuracy graph for the week. She can see if she's throwing her trash in the right bins and track her progress over time.
-- "Under Emily's trash log, you can see her logged photos and learn more about each item. Snapcycle helps you visualize your impact on the environment and identify ways you can improve. [DEMONSTRATOR scroll to pie chart]
+- Your profile is personalized and helps you develop better habits over time
+- Accuracy graph- see if you're throwing your trash in the right bins
+- Trash log- see logged items, learn more details about each one to see how you can improve, visualize your impact on the environment.
+
+[DEMONSTRATOR scroll to pie chart]
 
 DEMONSTRATOR
 - "You can also track which bins you use most. Let's try to get that landfill segment as small as possible." [DEMONSTRATOR profile to search]
@@ -40,4 +44,4 @@ ACTOR
 - "Checkout the News tab for recycling tips and tricks." [DEMONSTRATOR competition to news, tap on article]
 
 [ACTOR scroll through splash screens]
-Snapcycle - Snap a photo of your trash, track your progress over time, and become more environmentally conscious. Together we can make the world a greener place!
+Snapcycle - Snap a photo of your trash, track your progress over time, and join your community to become more environmentally conscious. Together we can make the world a greener place!
